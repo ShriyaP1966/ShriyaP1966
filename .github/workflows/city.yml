@@ -12,6 +12,9 @@ on:
 permissions:
   contents: write
 
+env:
+  THEME: lagoon        # lagoon | sunset | neon | holo | midnight  (must match the theme you generated the other assets with)
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -20,11 +23,11 @@ jobs:
       - name: Generate city
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 scripts/gen_city.py --login "${{ github.repository_owner }}" --out assets/city.svg
+        run: python3 scripts/gen_city.py --login "${{ github.repository_owner }}" --out assets/city.svg --theme "$THEME"
       - name: Commit and push
         run: |
-          git config user.name "${{ github.repository_owner }}"
-          git config user.email "${{ github.repository_owner }}@users.noreply.github.com"
+          git config user.name "ShriyaP1966"
+          git config user.email "shriyapatil1966@gmail.com"
           git add assets/city.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh commit city"

@@ -20,10 +20,10 @@
 <img src="assets/h-work.svg" alt="02 Featured work" width="100%"/>
 
 <p align="center">
-  <a href="https://github.com/ShriyaP1966/vigil"><img src="assets/card-vigil.svg" width="49%" alt="VIGIL: explainable scam-report linking"/></a>
-  <a href="https://github.com/ShriyaP1966/multilingual-llm-safety-benchmark"><img src="assets/card-safety.svg" width="49%" alt="Multilingual LLM Safety Benchmark"/></a>
-  <a href="https://github.com/ShriyaP1966/ModelForge"><img src="assets/card-modelforge.svg" width="49%" alt="ModelForge"/></a>
-  <a href="https://github.com/ShriyaP1966/STAKEOUT_HHGOA"><img src="assets/card-stakeout.svg" width="49%" alt="STAKEOUT: scam oracle for crypto wallets"/></a>
+  <a href="https://github.com/ShriyaP1966/vigil"><img src="assets/card-vigil.svg" width="100%" alt="VIGIL: explainable scam-report linking"/></a>
+  <a href="https://github.com/ShriyaP1966/multilingual-llm-safety-benchmark"><img src="assets/card-safety.svg" width="100%" alt="Multilingual LLM Safety Benchmark"/></a>
+  <a href="https://github.com/ShriyaP1966/ModelForge"><img src="assets/card-modelforge.svg" width="100%" alt="ModelForge"/></a>
+  <a href="https://github.com/ShriyaP1966/STAKEOUT_HHGOA"><img src="assets/card-stakeout.svg" width="100%" alt="STAKEOUT: scam oracle for crypto wallets"/></a>
 </p>
 
 <br/>
